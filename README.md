@@ -16,7 +16,7 @@ project/
     └── attack.cpp
 |
 ├── include/
-|   ├──PesTO.hpp
+|   ├── PesTO.hpp
 │   └── chess.hpp
 │
 ├── README.md
