@@ -1,6 +1,6 @@
 ## VoidFish
 
-![logo](https://i.imgur.com/3432ixs.png)
+![logo](https://i.imgur.com/vec6HJi.jpeg)
 
 VoidFish is a chess engine created in C++; it is aggressive and uses evaluation functions, negamax, and alphabeta, which is classic for a chess engine.
 
